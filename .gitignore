@@ -1,0 +1,9 @@
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.pdb
+
+app-test-out*.txt
+app-test-err*.txt
